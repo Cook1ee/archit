@@ -1,0 +1,38 @@
+#for number in range (1 , 11):
+ #   print("nums" ,number)
+#for number in range (1 , 21):
+ #   if number % 2==0 :
+  #      print("",number)
+
+
+# anynum = int(input("which table u want?:"))
+
+# for number in range (1 , 11):
+#        print(anynum ,"X",number,"=",anynum*number)
+       
+# def user ():
+#   name = input("what is ur name")
+#   print("user name is",name)
+# user ()
+
+# def calculate_age(bornyear):
+#   age = 2026 - bornyear
+#   print(age)
+#   # return age
+# calculate_age(2024)
+
+# def greed (name):
+#   print("good mornin",name)
+# greed("archit")
+
+# def check_login_attempts(attempts):
+#     if attempts > 3:
+#         return "Account locked"
+#     else:
+#         return "Login allowed"
+
+# print(check_login_attempts(2))
+# print(check_login_attempts(5))
+
+
+
